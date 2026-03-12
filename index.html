@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+ <html>
+    <head>
+        <title>
+            PizzaCakeTheCat
+        </title>
+    </head>
+    <body>
+        <script>
+        // School event entry thingy
+            let answer ;
+            answer = prompt( " Are you wearing a school ID ?")
+            answer = answer.toLowerCase() ;
+            if ( answer === " yes ") {
+                document.body.innerHTML += " Welcome to the even ! <br>" ;
+            }
+
+            else {
+                document.body.innerHTML += " Please show your ID . <br> " ;
+            }
+
+        // Jeep thing
+            let student ;
+            let senior ;
+
+            student = prompt ( " Are you a student ? ") ;
+            senior  = prompt ( " Are you a senior ?" ) ;
+            student = student.toLowerCase() ; 
+            senior  = senior.toLowerCase () ;
+            if ( student === " yes " && senior === " yes ") {
+                document.body.innerHTML += " You get a discounted fare . <br> " ;
+            }
+            else {
+                document.body.innerHTML += " You will pay the regular fare . <br> " ;
+            }
+        //Quiz grade evalualter
+            let score ;
+            score = prompt ( " Enter your quiz score (0 - 100) : " ) ;
+            score = parseFloat ( score ) ;
+            score = Number(score) ;
+            if ( score < 0 || score > 100 ) {
+                document.body.innerHTML += " Invalid score . <br> " ;
+            }
+            else if ( score >= 90 ) {
+                document.body.innerHTML += " Excellent ! <br> " ;
+            }
+            else if ( score >= 75 ) {
+                document.body.innerHTML += " Good job ! <br> " ;
+            }
+            else if ( score >= 60 ) {
+                docment.body.innerHTML += " You passed ! <br> " ;
+            }
+            else { 
+                document.body.innerHTML += " You need to review . <br> " ;
+            }
+        // Data promo slelector tihign
+            let choice ; 
+            choice = prompt ( " Choose promo A , B , or C : " ) ;
+            choice = choice.toUpperCase () ;
+            switch ( choice ) {
+                case " A " :
+                    document.body.innerHTML += " 1GB for 1 day ! <br> " ;
+                    break ;
+                case " B " :
+                    document.body.innerHTML += " 5 GB for 7 days ! <br> " ;
+                    break ;
+                case " C " :
+                    document.body.innerHTML += " 10 GB for 30 days ! <br > " ;
+            default : 
+                    document.body.innerHTML += " Invalid choice . <br> " ;
+            }
+        // Vocwel Countenr
+           let name ;
+           let count ;
+           name = prompt ( "Enter your full name . " ) ;
+           name = name.toLowerCase () ;
+           count = 0;
+
+           for(let i = 0 ; i < name.length ; i++ ) {
+            if (
+                name[i] === " a " ||
+                name[i] === " e " ||
+                name[i] === " o " ||
+                name[i] === " i " ||
+                name[i] === " u "
+            ){
+                count++ ;
+           }
+        } document.body.innerHTML += " Your name contains " + count + " vowels . <br> " ;
+    // Usenrname Validaitior
+           let username ;
+           let hasSpace ;
+           username = prompt ( " Enter a username (no spaces !) : " ) ;
+           hasSpace = false ;
+           for (let i = 0 ; i < username.length ; i++ ) {
+            if ( username[i] === " " ) {
+                hasSpace = true ;
+            if(hasSpace = true ) {
+                document.body.innerHTML += " Username must not have spaces . <br> " ;
+            }
+            else if ( username.length < 6 ) {
+                document.body.innerHTML += " Username must be at least 6 characters long . <br> " ;
+            }
+            else {
+                document.body.innerHTML += " Valid username . <br> " ;
+            }
+            }
+           }
+    // Secrue login Systme
+           let password ;
+           let attempts ;
+           attempts = 0 ;
+
+           while (attempts < 3 ) {
+            password = prompt ( " Enter your password : " ) ;
+            if ( password === "Grade9JS" ) {
+                document.body.innerHTML += " Login successful ! <br> " ;
+                break ;
+            }
+            attempts ++ ;
+            if ( attempts === 3 ) {
+                document.body.innerHTML += " Account locked . <br> " ;
+            }
+           }
+        </script>
+    </body>
+ </html>
